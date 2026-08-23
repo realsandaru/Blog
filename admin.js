@@ -1,10 +1,10 @@
-﻿/* =========================================
+/* =========================================
    admin.js — Admin panel logic
    ========================================= */
 
 // ── Config ────────────────────────────────
 // Change this password before deploying!
-const ADMIN_PASSWORD = 'changeme';
+const ADMIN_PASSWORD = 'sandariisgood';
 const STORAGE_KEY    = 'blog_articles';
 
 // ── State ─────────────────────────────────
