@@ -1,0 +1,10 @@
+﻿[
+  {
+    "id": "welcome",
+    "title": "Welcome to my blog",
+    "date": "2026-08-24",
+    "tags": ["personal", "intro"],
+    "summary": "A first note to kick things off — what this space is and why I'm writing here.",
+    "content": "This is the first entry. I've been meaning to have a place to write things down for a while now — not a polished portfolio, not a social feed, just a quiet corner to think out loud.\n\nExpect posts about things I'm building, reading, or figuring out. No particular cadence, no particular agenda. Just writing when something feels worth sharing.\n\nGlad you're here."
+  }
+]

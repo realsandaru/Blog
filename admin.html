@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Sandaru Herath</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+
+  <div class="admin-wrapper">
+
+    <!-- Header -->
+    <header class="admin-header">
+      <div>
+        <h1>Admin Panel</h1>
+        <p class="subtitle">Sandaru Herath · Blog</p>
+      </div>
+      <a href="index.html" class="view-blog-link">&#x2190; View blog</a>
+    </header>
+
+    <!-- Login -->
+    <section id="login-screen">
+      <h2>Enter password to continue</h2>
+      <div class="form-group">
+        <label for="pw-input">Password</label>
+        <input type="password" id="pw-input" placeholder="••••••••" autocomplete="current-password" />
+        <p class="error-msg" id="pw-error" style="display:none;">Incorrect password.</p>
+      </div>
+      <button class="btn btn-primary" id="login-btn">Continue</button>
+    </section>
+
+    <!-- Admin Main -->
+    <div id="admin-main">
+
+      <!-- Articles list -->
+      <section class="admin-section" id="articles-section">
+        <div class="section-header">
+          <h2>Articles</h2>
+          <button class="btn btn-primary" id="new-article-btn">+ New article</button>
+        </div>
+        <table class="articles-table" aria-label="Articles list">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Date</th>
+              <th>Tags</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="articles-tbody">
+            <!-- rows rendered by admin.js -->
+          </tbody>
+        </table>
+        <p id="no-articles-msg" style="font-size:0.88rem;color:var(--text-muted);margin-top:20px;display:none;">No articles yet. Create your first one.</p>
+      </section>
+
+      <!-- Editor -->
+      <section id="editor-section">
+        <div class="editor-header">
+          <h2 id="editor-heading">New article</h2>
+          <div class="editor-actions">
+            <button class="btn btn-secondary" id="cancel-edit-btn">Cancel</button>
+            <button class="btn btn-primary" id="save-article-btn">Save</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="art-title">Title</label>
+          <input type="text" id="art-title" placeholder="Article title" />
+        </div>
+
+        <div class="editor-row">
+          <div class="form-group">
+            <label for="art-date">Date</label>
+            <input type="date" id="art-date" />
+          </div>
+          <div class="form-group">
+            <label for="art-tags">Tags <span style="font-weight:400;opacity:.6;">(comma-separated)</span></label>
+            <input type="text" id="art-tags" placeholder="personal, projects" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="art-summary">Summary <span style="font-weight:400;opacity:.6;">(shown on list)</span></label>
+          <input type="text" id="art-summary" placeholder="One-sentence overview of the article" />
+        </div>
+
+        <div class="form-group">
+          <label for="art-content">Content</label>
+          <textarea id="art-content" placeholder="Write your article here...&#10;&#10;Supports basic markdown: **bold**, *italic*, `code`, ## Heading, > quote, [text](url)"></textarea>
+          <p class="form-hint">Supports: **bold** *italic* `code` ## Heading ### Subheading &gt; blockquote [text](url)</p>
+        </div>
+      </section>
+
+      <!-- Export section -->
+      <section class="admin-section" id="export-section">
+        <div class="section-header">
+          <h2>Export</h2>
+        </div>
+        <div class="export-box">
+          <p>
+            This blog is static — articles are stored in <code>articles.json</code>.<br />
+            After making changes, copy the JSON below and replace your <code>articles.json</code> file, then push to GitHub.
+          </p>
+          <textarea id="export-json" readonly spellcheck="false" aria-label="articles.json export"></textarea>
+          <button class="btn btn-secondary" id="copy-json-btn">Copy JSON</button>
+        </div>
+      </section>
+
+    </div><!-- /admin-main -->
+
+    <footer class="admin-footer">
+      <p>Changes are stored locally in your browser until you export and deploy.</p>
+    </footer>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

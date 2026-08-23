@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandaru Herath</title>
+  <meta name="description" content="Notes on things I'm building, reading, and figuring out." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="site-wrapper">
+
+    <!-- Header -->
+    <header class="site-header">
+      <h1 id="blog-title" role="banner">Sandaru Herath</h1>
+      <p class="tagline">Notes on things I'm building, reading, and figuring out.</p>
+    </header>
+
+    <!-- Article List View -->
+    <main id="list-view">
+      <div class="articles-list" id="articles-list" role="list" aria-label="Articles">
+        <!-- Populated by script.js -->
+      </div>
+      <div class="empty-state" id="empty-state" style="display:none;">
+        <p>Nothing here yet. Check back soon.</p>
+      </div>
+    </main>
+
+    <!-- Article Detail View -->
+    <section id="detail-view" class="article-detail" aria-label="Article detail" aria-live="polite">
+      <button class="back-link" id="back-btn" aria-label="Back to all articles">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M10 13L5 8l5-5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        All articles
+      </button>
+      <div id="detail-meta" class="detail-date"></div>
+      <h1 id="detail-title" class="detail-title"></h1>
+      <div id="detail-tags" class="detail-tags"></div>
+      <hr class="detail-divider" />
+      <article id="detail-body" class="article-body"></article>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p id="footer-copy">&copy; 2026 Sandaru Herath</p>
+      <a href="admin.html" class="footer-admin-link" aria-label="Admin panel">&#x22EF;</a>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
